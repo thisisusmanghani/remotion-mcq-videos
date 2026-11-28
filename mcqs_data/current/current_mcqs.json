@@ -1793,5 +1793,26 @@
       "investify.pk",
       "24newshd.tv"
     ]
+  },
+  {
+    "question": "In November 2026, researchers developed a tiny sensor that can recognize silent speech when mounted where?",
+    "options": [
+      "A) On a tooth",
+      "B) Behind the ear",
+      "C) On the wrist",
+      "D) In an eyeglass frame"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A tiny tooth-mounted sensor recognizing silent speech, named 'InvisiSpeech', was developed by ETH Zurich in November 2026.",
+    "category": "Current Affairs",
+    "topic": "Technology Innovation",
+    "createdAt": "2026-11-28T22:31:47.746Z",
+    "sources": [
+      "borderless.net",
+      "reporteri.net",
+      "roboticsandautomationnews.com",
+      "independent.co.uk",
+      "24newshd.tv"
+    ]
   }
 ]
