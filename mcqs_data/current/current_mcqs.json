@@ -1814,5 +1814,25 @@
       "independent.co.uk",
       "24newshd.tv"
     ]
+  },
+  {
+    "question": "On November 29, 2026, Pakistan's Prime Minister reaffirmed the country's commitment to the resolution of which issue?",
+    "options": [
+      "A) Kashmir conflict",
+      "B) Palestinian issue",
+      "C) Syrian civil war",
+      "D) Yemen crisis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "On November 29, 2026, PM Shehbaz Sharif reaffirmed Pakistan's commitment to a resolution of the Palestinian issue.",
+    "category": "Current Affairs",
+    "topic": "Pakistan's Palestine Stance",
+    "createdAt": "2026-11-29T07:36:19.891Z",
+    "sources": [
+      "radio.gov.pk",
+      "tribune.com.pk",
+      "nation.com.pk",
+      "minutemirror.com.pk"
+    ]
   }
 ]
