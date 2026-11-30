@@ -1834,5 +1834,47 @@
       "nation.com.pk",
       "minutemirror.com.pk"
     ]
+  },
+  {
+    "question": "In November 2026, which date marked the second supermoon, also known as the Beaver Moon, visible globally?",
+    "options": [
+      "A. November 22",
+      "B. November 24",
+      "C. November 26",
+      "D. November 28"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The second supermoon of 2026, the Beaver Moon, reached its full phase on November 24, 2026.",
+    "category": "Current Affairs",
+    "topic": "Supermoon",
+    "createdAt": "2026-11-30T08:34:34.859Z",
+    "sources": [
+      "space.com",
+      "almanac.com",
+      "farmersalmanac.com",
+      "timeanddate.com",
+      "theskylive.com"
+    ]
+  },
+  {
+    "question": "In November 2026, which team won the ACC Asia Cup Rising Stars title by defeating Pakistan A in the final?",
+    "options": [
+      "A. Sri Lanka A",
+      "B. India A",
+      "C. Bangladesh A",
+      "D. Afghanistan A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sri Lanka A won the ACC Asia Cup Rising Stars title on November 29, 2026, by defeating Pakistan A.",
+    "category": "Current Affairs",
+    "topic": "Asia Cup Rising Stars Cricket",
+    "createdAt": "2026-11-30T08:34:34.859Z",
+    "sources": [
+      "livemint.com",
+      "cricketworld.com",
+      "timesofoman.com",
+      "newsfirst.lk",
+      "aljazeera.com"
+    ]
   }
 ]
