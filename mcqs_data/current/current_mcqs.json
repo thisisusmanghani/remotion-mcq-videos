@@ -1876,5 +1876,26 @@
       "newsfirst.lk",
       "aljazeera.com"
     ]
+  },
+  {
+    "question": "In December 2026, Pakistan International Airlines (PIA) resumed direct flights to which major UK city after six years?",
+    "options": [
+      "London",
+      "Manchester",
+      "Birmingham",
+      "Glasgow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In December 2026, PIA resumed direct flights to Birmingham, UK, after a six-year break.",
+    "category": "Current Affairs",
+    "topic": "PIA Resumes Flights",
+    "createdAt": "2026-12-01T16:11:45.416Z",
+    "sources": [
+      "arabnews.pk",
+      "nation.com.pk",
+      "airserviceone.com",
+      "travelmole.com",
+      "adsadvance.co.uk"
+    ]
   }
 ]
